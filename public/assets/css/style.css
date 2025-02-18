@@ -1,0 +1,554 @@
+
+body{
+    font-family: "Montserrat", serif;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+    color: #000;
+    box-sizing: border-box;
+}
+
+.site-header{
+    border-bottom: 2px solid #D9D9D9;
+}
+.site-header .sec-heading .heading{
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+.sidebar{
+    align-self: stretch;
+    min-height: calc(100vh - 103px);
+    max-width: 260px;
+    background-color: #F8F8F8;
+}
+
+.sidebar .sidebar-nav .nav-link{
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 400;
+    padding: 0;
+}
+.sidebar .sidebar-nav .nav-link:not(:last-child){
+    margin-bottom: 12px;
+}
+
+.sidebar .sidebar-nav .nav-link.active{
+    font-weight: 700;
+}
+
+.sidebar .sidebar-nav .nav-link a{
+    padding: 10px 12px;
+    color: #8d8a8a; 
+    /* border-radius: 10px; */
+    text-decoration: none;
+}
+.sidebar .sidebar-nav .nav-link a span{
+    width: 30px;
+}
+.sidebar .sidebar-nav .nav-link.active a{
+    color: #ffffff;
+    font-weight: 400;
+    background: rgb(139,84,254);
+    background: #E23B37;
+    border-radius: 15px;
+} 
+
+.sidebar .sidebar-nav .nav-link a:hover{
+    color: #ffffff;
+    background: rgb(139,84,254);
+    background: #E23B37;
+    border-radius: 15px;
+}
+.sidebar .sidebar-nav .nav-link a:hover svg, .sidebar .sidebar-nav .nav-link.active a svg{stroke: #fff;}
+
+.main-content{
+    max-width: calc(100% - 260px);
+}
+.site-header .menu-icon{
+    width: 30px;
+    right: 24px;
+}
+.site-header .menu-icon:before,
+.site-header .menu-icon:after,
+.site-header .menu-icon .line {
+    background: #000;
+    content: "";
+    display: block;
+    height: 2px;
+    border-radius: 3px;
+    margin: 7px 0;
+    transition: 0.5s; 
+}
+.site-header .menu-icon.active:before {
+    transform: translateY(8px) rotate(135deg);
+}
+.site-header .menu-icon.active:after {
+    transform: translateY(-11px) rotate(-135deg);
+}
+.site-header .menu-icon.active .line {
+    transform: scale(0);
+}
+.main-parent{
+    height: auto;
+}
+
+.site-header .right-action{
+    margin-left: auto;
+}
+
+.site-header .right-action .points .total-points{
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 18px;
+    color: #8d8a8a;
+}
+.site-header .right-action .settings .fa-cog{
+    font-size: 32px;
+    color: #8d8a8a;
+} 
+.site-header .right-action .user-account .user-img{
+    cursor: pointer;
+    border-radius: 50px;
+}
+.site-header .right-action .dropdown-menu{
+    margin-top: 24px !important;
+    border-radius: 0;
+}
+.site-header .right-action .dropdown-toggle::after{
+    display: none;
+}
+.site-header .right-action .dropdown-item.active, 
+.site-header .right-action .dropdown-item:active{
+    color: #212529;
+    background-color: #e9ecef;
+}
+
+.site-header .right-action .dropdown-item:focus, 
+.site-header .right-action .dropdown-item:hover{
+    color: #ffffff;
+    background: rgb(139,84,254);
+    background: linear-gradient(90deg, rgba(139,84,254,1) 0%, rgba(93,223,230,1) 62%, rgba(93,223,230,1) 100%);
+}
+
+.main-content .heading{
+    font-size: 32px;
+}
+.main-content .card-cont-wrap{
+    column-gap: 30px;
+}
+.main-content .card-cont{
+    padding: 12px 14px 14px 14px;
+    max-width: 292px;
+    border-radius: 20px;
+    background-color: #F8F8F8;
+    border: 3px solid transparent;
+}
+.main-content .card-cont.live{
+    border-color:#8073F8;
+}
+.main-content .card-cont.inactive{
+    border-color:#737373;
+}
+
+.main-content .card-cont .channel-status{
+    font-size: 16px;
+    line-height: 14px;
+    text-align: right;
+    text-transform: uppercase;
+}
+.main-content .card-cont .channel-status::after{
+    position: absolute;
+    content: "";
+    width: 12px;
+    height: 12px;
+    right: 42px;
+    top: 1px;
+    border-radius: 12px;
+    background-color: #8073F8;
+}
+.main-content .card-cont .channel-status.inactive::after{
+    display: none;
+}
+
+.main-content .card-cont .channel-status.live{
+    color: #8073F8;
+}
+.main-content .card-cont .channel-status.inactive{
+    color: #737373;
+}
+.main-content .card-cont .channel-inner{
+    margin-top: 12px;
+}
+.main-content .card-cont .sm-heading{
+    font-size: 18px;
+    line-height: 16px;
+}
+.main-content .card-cont .sm-heading.live{
+    color: #8073F8;
+}
+.main-content .card-cont .sm-heading.inactive{
+    color: #737373;
+}
+.main-content .card-cont .channel-inner .card-text{
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 17px;
+    color: #737373;
+}
+.main-content .leads-table .status{
+    width: 12px;
+    height: 12px;
+    border-radius: 12px;
+}
+.main-content .leads-table {
+    width: 100%;
+    max-width: 1350px;
+    min-width: max-content;
+}
+.main-content .leads-table .status.active{
+    background-color: #70F17F;
+}
+.main-content .leads-table .status.inactive{
+    background-color: #8b8b8b;
+}
+.main-content .btn-back{
+    color: #A6A6A6;
+}
+.main-content .btn-back:hover{
+    color: #000;
+}
+
+.main-content .row-with-bg{
+    border-radius: 12px;
+    background: rgb(139, 84, 254);
+    background: linear-gradient(90deg, rgba(139, 84, 254, 1) 0%, rgba(93, 223, 230, 1) 62%, rgba(93, 223, 230, 1) 100%);
+}
+.main-content .label{
+    font-size: 16px;
+    font-weight: 500;
+    color: #676767;
+}
+
+.main-content input, 
+.main-content textarea{
+    color: #000;
+    font-weight: 500;
+    border-radius: 0;
+    border-color: #9d9d9d;
+}
+.main-content textarea{
+    min-height: 100px;
+}
+.main-content input:focus, 
+.main-content textarea:focus{
+    box-shadow: none;
+    border-color: #222;
+}
+.main-content .btn-default{
+    font-size: 18px;
+    line-height: 18px;
+    border-radius: 12px;
+    font-weight: 500;
+    margin-left: auto;
+    border: transparent;
+    background: rgb(139, 84, 254);
+    background: linear-gradient(90deg, rgba(139, 84, 254, 1) 0%, rgba(93, 223, 230, 1) 62%, rgba(93, 223, 230, 1) 100%);
+}
+.main-content .webpage-iframe{
+    border: 2px solid #676767;
+}
+.main-content .sm-heading{
+    font-size: 20px;
+    font-weight: 700;
+}
+.main-content .text-badge{
+    padding: 12px 16px;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 500;
+    background: #f4f4f4;
+    border-radius: 20px;
+    margin-right: 4px;
+}
+
+.main-content .tags-cont{
+    border: 1px solid #676767;
+}
+
+.main-content .lbl-container {
+    /* display: inline-block; */
+    clear: both;
+    position: relative;
+    margin-bottom: 0;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 500;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+.main-content .lbl-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+  
+.main-content .lbl-container .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 30px;
+    width: 100%;
+    z-index: -1;
+    border-radius: 16px;
+    background-color: transparent;
+}
+.main-content .lbl-container:hover input ~ .checkmark {
+    background-color: transparent;
+}
+  
+.main-content .lbl-container input:checked ~ .checkmark {
+    background-color: #ECEAEA;
+}
+  
+.main-content .lbl-container .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+  
+.main-content .lbl-container input:checked ~ .checkmark:after {
+    display: block;
+}
+.main-content .tags-verticals{
+    cursor: pointer;
+}
+
+/*......................Vidhu Css Start.................*/
+.donations .table>:not(caption)>*>*{color: #000;font-weight: 500;background-color: #fff;border-color: #bfbdbc;}
+.donations .table-bordered>:not(caption)>*>*{border-width: 1px;}
+.donations  .table-striped>tbody>tr:nth-of-type(odd)>*{--bs-table-accent-bg:transparent;}
+.donations  .table>:not(:first-child){border-top: none;}
+.donation-content .donation{font-weight: 700;font-size: 19px;line-height: 100%;color: #fff; background: #e23b37; padding: 12px 24px; text-transform: capitalize; border-radius: 8px; outline: none; border: none;}
+.donation-content{max-width: 900px; width: 100%;}
+.donation-content.dashboard-main{max-width: 1100px; width: 100%;}
+.donation-content .progress-box .progress{width: 250px; height: 40px;border-radius: 30px; background: #ffa100;}
+.donation-content .progress-box .progress .progress-bar{ border-radius: 30px;background: #e23b37;}
+.donation-content .progress-box .value{font-weight: 700;font-size: 18px;line-height: 100%;}
+.donation-content .progress-box .value .increase{color: #e23b37;}
+.dashboard-main .p-text{font-weight: 700;font-size: 16px;line-height: 100%; margin-bottom: 12px;}
+.dashboard-main .small-text{font-weight: 700;font-size: 11px;line-height: 100%;color: #ffa100;margin-bottom: 0;}
+.dashboard-main .dash-btns{font-weight: 700;font-size: 14px;line-height: 100%;color: #fff; padding: 12px 24px; text-transform: capitalize; border-radius: 30px; outline: none; border: none;width: 250px;}
+.dashboard-main .dash-btns.social{ background: #e23b37;}
+.dashboard-main .dash-btns.resource{ background: #ffa100;}
+.dashboard-main .right-bar{border-left: 8px solid #f8f8f8;}
+.dashboard-main .right-bar .mid-content{width: 100%; max-width: 600px;}
+.dashboard-main  .right-bar .mid-content .p-text{ font-size: 22px;}
+.dashboard-main  .right-bar .mid-content .count{font-weight: 700;font-size: 52px;line-height: 100%;color: #e23b37;}
+.dashboard-main  .right-bar .mid-content .days{font-weight: 700;font-size: 27px;line-height: 100%;color: #000;}
+.dashboard-main  .right-bar .mid-content .p-text{ font-size: 22px;}
+.dashboard-main  .yellow-text{color: #ffa100;}
+.dashboard-main .p-text.redtext{color: #a6a6a6;}
+/*......................Vidhu Css End.................*/
+@media(max-width: 1600px){
+    .site-header .sec-heading .heading{
+        font-size: 32px;
+    }
+    .logo img{
+        max-width: 280px;
+        height: auto;
+    }
+    .main-content .info-bar h2{
+        font-size: 24px;
+    }
+    .sidebar .sidebar-nav .nav-link{
+        font-size: 26px;
+    }
+    .main-content .card-cont{
+        max-width: 282px;
+    }
+} 
+
+@media(max-width: 1440px){
+    .main-content .heading{
+        font-size: 24px;
+    }
+    .donation-content .left-bar .baddylogo{max-width: 200px;margin: 0 auto;}
+    .donation-content .progress-box .progress{width: 175px;height: 32px;}
+    .dashboard-main .dash-btns{font-size: 12px;  padding: 10px 16px;width: 175px;}
+    .dashboard-main .right-bar .mid-content .count{font-size: 44px}
+}
+
+@media(max-width: 1366px){
+    .logo img{
+        max-width: 250px;
+    }
+    .sidebar .sidebar-nav .nav-link{
+        font-size: 24px;
+    }
+    .site-header .sec-heading .heading{ 
+        font-size: 32px;
+    }
+    .btn-default{
+        font-size: 16px; 
+        padding: 0 10px;
+        height: 40px;
+    }
+    .main-content .form-label{
+        font-size: 18px;
+    }
+}
+ 
+@media(max-width: 1199px){
+    .logo img {
+        max-width: 210px;
+    }
+    .site-header .right-action .dropdown-menu{
+        margin-top: 19px !important;
+    }
+    .sidebar{
+        max-width: 232px;
+    }
+    .main-content{
+        max-width: calc(100% - 232px);
+    }
+    .sidebar .sidebar-nav .nav-link{
+        font-size: 20px;    
+    }
+    .main-content .lead-table-wrap{
+        overflow-x: auto;
+    }
+    .sidebar{
+        min-height: calc(100vh - 93px);
+    }
+    .donation-content .left-bar .baddylogo{max-width: 175px;}
+    .dashboard-main .p-text{margin-bottom: 8px;font-size: 14px;}
+    .dashboard-main .right-bar .mid-content .p-text{font-size: 18px;}
+    .donation-content .progress-box .value{font-size: 16px;}
+    .dashboard-main .ptext{font-size: 14px;}
+    .left-bar.w-25{width: 30% !important;}
+    .right-bar.w-75{width: 70% !important;}
+}
+
+@media(max-width: 991px){
+    .site-header .sec-heading .heading{
+        font-size: 24px;
+    }
+    .logo img {
+        max-width: 200px;
+    }
+    .sidebar {   
+        max-width: 210px;
+    }
+    .sidebar .sidebar-nav .nav-link{
+        font-size: 18px;
+    }
+    .site-header .right-action .dropdown-menu{
+        margin-top: 17px !important;
+    }
+    .main-content{
+        max-width: calc(100% - 210px);
+    }
+    .main-content .card-cont{
+        max-width: 100%;
+    }
+    .sidebar{
+        min-height: calc(100vh - 90px);
+    }
+    .left-bar.w-25, .right-bar.w-75{width: 100% !important;border: none;}
+    .donation-content{flex-flow: column;}
+    .donation-content .left-bar .baddylogo{margin-left: auto; margin-right: auto;}
+    .dashboard-main .dash-btns.resource{margin-left: 20px;}
+    .donation-content .progress-box .value{font-size: 15px;}
+}
+
+
+@media(max-width: 767px){
+    body.hide_body{
+        overflow: hidden;
+    }
+    .sidebar{
+        position: absolute;
+        margin-left: -210px;
+        transition: all 0.3s ease-out;
+        z-index: 8;
+    }
+    .sidebar-overlay{
+        position: absolute;
+        content: "";
+        width: 0;
+        height: 100%;
+        left: 0;
+        top: 0;
+        background-color: rgba(0,0,0,0.6);
+        transition: all 0.3s ease-out;
+        z-index: 6;
+        opacity: 0;
+    }
+    .sidebar-overlay.active{
+        width: 100%;
+        opacity: 1;
+    }
+    .sidebar.active{
+        margin-left: 0;
+    }
+    .main-parent{
+        min-height: 100vh;
+    }
+    .main-content{
+        max-width: 100%;
+    }
+    .dashboard-main .dash-btns.resource{margin-left: 0px;}
+    .donation-content .progress-box .progress{width: 300px;}
+    .text-cntr{text-align: center;}
+}
+
+@media(max-width: 575px){
+    .logo img {
+        max-width: 140px;
+    }
+    .site-header .sec-heading .heading {
+        font-size: 20px;
+    }
+    .site-header .menu-icon{
+        right: 15px;
+    }
+    .site-header .right-action .dropdown-menu {
+        margin-top: 14px !important;
+    }
+    .main-content .heading{
+        font-size: 28px;
+    }
+    .site-header .right-action .points .total-points{
+        font-size: 20px;
+    }
+    .site-header .right-action .user-account .user-img{
+        width: 40px;
+        height: 40px;
+    }
+    .site-header .right-action .user-account .user-img img{
+        width: 100%;
+        height: auto;
+    }
+    .site-header .right-action .settings .fa-cog{
+        font-size: 24px;
+        margin-top: 6px;
+    }
+    .sidebar{
+        min-height: calc(100vh - 74px);
+    }
+}
+
+@media(max-width: 480px){
+    .logo img{
+        max-width: 120px;
+    }
+}
